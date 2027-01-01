@@ -14,7 +14,3 @@ Trabalho entre a computação e as ciências sociais. Sou engenheiro de machine 
 Falta: como você foi da computação e da ciência política para a antropologia.
 Falta: o que te interessa fora do trabalho.
 -->
-
-## agora
-
-Escrevo um artigo sobre a mudança de paradigma no NLP com a chegada dos LLMs, a partir de entrevistas com pesquisadores.
