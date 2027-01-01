@@ -31,8 +31,8 @@ from markupsafe import Markup
 from mdit_py_plugins.anchors import anchors_plugin
 from mdit_py_plugins.footnote import footnote_plugin
 
-# Trocar quando o domínio .page estiver no ar.
-ENDERECO = "https://ciriatico.github.io"
+# O domínio também está configurado em Settings > Pages, no GitHub.
+ENDERECO = "https://ciriatico.page"
 
 # Ordem do seletor de línguas e do menu de seções.
 LINGUAS = ["pt", "en", "ru"]

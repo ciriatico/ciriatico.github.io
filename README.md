@@ -1,6 +1,6 @@
 # ciriatico.github.io
 
-Meu site pessoal: só texto, em português, inglês e russo. Um script em Python, o `gerar.py`, monta o site, e o GitHub Actions publica a cada push na `main`.
+Meu site pessoal, em https://ciriatico.page: só texto, em português, inglês e russo. Um script em Python, o `gerar.py`, monta o site, e o GitHub Actions publica a cada push na `main`.
 
 ## Publicar um texto
 
