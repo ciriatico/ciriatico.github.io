@@ -1,0 +1,19 @@
+---
+layout: pagina
+---
+{%- assign l = page.lang -%}
+{{ content }}
+{%- for g in site.data.trajetoria %}
+<section>
+<h2>{{ g.titulo[l] }}</h2>
+{%- for i in g.itens %}
+<div class="item"><span>{{ i.ano }}</span><div>
+<div><b>{{ i.nome }}</b></div>
+<div>{{ i.cargo[l] }}.</div>
+{%- if i.descricao[l] %}
+<div>{{ i.descricao[l] }}</div>
+{%- endif %}
+</div></div>
+{%- endfor %}
+</section>
+{%- endfor %}

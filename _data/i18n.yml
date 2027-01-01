@@ -1,0 +1,61 @@
+# Textos da interface em cada língua.
+pt:
+  codigo: pt-BR
+  lingua: português
+  nome: Gabriel Ciriático
+  aria_linguas: Idioma
+  aria_secoes: Seções
+  mais_eu: mais sobre mim
+  mais_trajetoria: trajetória completa
+  ultimos: últimos escritos
+  mais_escritos: todos os escritos
+  tecnicos: técnicos
+  pessoais: pessoais
+  tecnico: técnico
+  pessoal: pessoal
+  vazio: Nada publicado ainda.
+  assinar: Assinar
+  feed: feed dos escritos
+  voltar: voltar
+  onde: onde me achar
+  recomendo: sites que recomendo
+en:
+  codigo: en
+  lingua: english
+  nome: Gabriel Ciriático
+  aria_linguas: Language
+  aria_secoes: Sections
+  mais_eu: more about me
+  mais_trajetoria: full background
+  ultimos: latest writing
+  mais_escritos: all writing
+  tecnicos: technical
+  pessoais: personal
+  tecnico: technical
+  pessoal: personal
+  vazio: Nothing published yet.
+  assinar: Subscribe
+  feed: writing feed
+  voltar: back
+  onde: where to find me
+  recomendo: sites I recommend
+ru:
+  codigo: ru
+  lingua: русский
+  nome: Габриэл Сириатико # transliteração provisória
+  aria_linguas: Язык
+  aria_secoes: Разделы
+  mais_eu: подробнее обо мне
+  mais_trajetoria: весь путь
+  ultimos: новые тексты
+  mais_escritos: все тексты
+  tecnicos: технические
+  pessoais: личные
+  tecnico: техническое
+  pessoal: личное
+  vazio: Пока ничего не опубликовано.
+  assinar: Подписаться
+  feed: лента текстов
+  voltar: назад
+  onde: где меня найти
+  recomendo: сайты, которые я рекомендую

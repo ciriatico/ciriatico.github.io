@@ -1,0 +1,58 @@
+# Campos opcionais: ano, descricao e resumo (versão curta usada na página inicial).
+# O que não for preenchido não aparece no site.
+- titulo: { pt: trabalho, en: work, ru: работа }
+  na_inicial: true
+  itens:
+    - ano: "2026-"
+      nome: Itaú
+      cargo:
+        pt: Engenheiro de machine learning
+        en: Machine learning engineer
+        ru: Инженер по машинному обучению
+      # descricao: { pt: , en: , ru: }
+    - ano: "2025-2026"
+      nome: Solfácil
+      cargo:
+        pt: Machine learning engineer
+        en: Machine learning engineer
+        ru: Инженер по машинному обучению
+      descricao:
+        pt: "Agentes de IA: ferramentas e servidores MCP para os agentes, e o serviço que avalia as respostas deles com outro modelo."
+        en: "AI agents: tools and MCP servers for the agents, and the service that grades their answers with another model."
+        ru: "ИИ-агенты: инструменты и MCP-серверы для агентов, а также сервис, который оценивает их ответы с помощью другой модели."
+    - nome: SantoDigital
+      # ano: "" e cargo exato
+      cargo:
+        pt: Machine learning
+        en: Machine learning
+        ru: Машинное обучение
+      # descricao: { pt: , en: , ru: }
+
+- titulo: { pt: pesquisa, en: research, ru: исследования }
+  na_inicial: true
+  itens:
+    - nome: KnEDLe, UnB
+      # ano: ""
+      resumo:
+        pt: pesquisa em NER jurídico
+        en: legal NER research
+        ru: исследования NER в юридических текстах
+      cargo:
+        pt: Reconhecimento de entidades em textos jurídicos
+        en: Named entity recognition in legal texts
+        ru: Распознавание именованных сущностей в юридических текстах
+      descricao:
+        pt: Dados e modelos para extrair informação do Diário Oficial do Distrito Federal.
+        en: Data and models to extract information from the official gazette of Brazil's Federal District.
+        ru: Данные и модели для извлечения информации из официального вестника Федерального округа Бразилии.
+
+- titulo: { pt: formação, en: education, ru: образование }
+  itens:
+    - ano: "2025"
+      nome: UnB
+      cargo: { pt: Ciência da Computação, en: Computer Science, ru: Информатика }
+      # descricao: tema do TCC
+    - ano: "2020"
+      nome: UnB
+      cargo: { pt: Ciência Política, en: Political Science, ru: Политология }
+      # descricao: tema do TCC

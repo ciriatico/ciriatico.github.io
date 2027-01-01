@@ -1,0 +1,31 @@
+title: Gabriel Ciriático
+# Trocar quando o domínio .page estiver no ar.
+url: https://ciriatico.github.io
+
+# Ordem do seletor de línguas e do menu de seções.
+linguas: [pt, en, ru]
+secoes: [inicio, eu, trajetoria, publicacoes, escritos, links]
+
+# Os textos ficam em <língua>/_posts/, e a pasta entra no endereço: /pt/so-texto/
+permalink: /:categories/:title/
+
+kramdown:
+  syntax_highlighter_opts:
+    disable: true
+
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: pagina }
+  # Estes vêm antes dos de língua: se vierem depois, o layout acima prevalece.
+  - scope: { path: "", type: posts }
+    values: { layout: texto }
+  - scope: { path: "", type: drafts }
+    values: { layout: texto }
+  - scope: { path: pt }
+    values: { lang: pt }
+  - scope: { path: en }
+    values: { lang: en }
+  - scope: { path: ru }
+    values: { lang: ru }

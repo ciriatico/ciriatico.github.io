@@ -1,0 +1,35 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- if page.collection == "posts" -%}{%- assign lista = site.posts -%}{%- else -%}{%- assign lista = site.pages -%}{%- endif -%}
+<!doctype html>
+<html lang="{{ t.codigo }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.ref == "inicio" %}{{ t.nome }}{% else %}{{ page.title | escape }} - {{ t.nome }}{% endif %}</title>
+{%- if page.description %}
+<meta name="description" content="{{ page.description | escape }}">
+{%- endif %}
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+{%- if page.ref %}{% for p in lista %}{% if p.ref == page.ref %}
+<link rel="alternate" hreflang="{{ site.data.i18n[p.lang].codigo }}" href="{{ p.url | absolute_url }}">
+{%- endif %}{% endfor %}{% endif %}
+<link rel="alternate" type="application/atom+xml" title="{{ t.feed }}" href="{{ '/' | append: page.lang | append: '/feed.xml' | relative_url }}">
+<link rel="icon" type="image/svg+xml" href="{{ '/favicon.svg' | relative_url }}">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ '/favicon-32.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}">
+<link rel="stylesheet" href="{{ '/css/site.css' | relative_url }}">
+</head>
+<body>
+{% include linguas.html %}
+{%- if page.ref == "inicio" %}
+<h1>{{ t.nome }}</h1>
+{%- endif %}
+{% include menu.html %}
+<main>
+{%- if page.ref != "inicio" and page.collection != "posts" %}
+<h1>{{ page.title }}</h1>
+{%- endif %}
+{{ content }}
+</main>
+</body>
+</html>
