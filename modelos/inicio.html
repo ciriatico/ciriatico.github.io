@@ -1,0 +1,35 @@
+{% extends "pagina.html" %}
+{% from "_lista.html" import lista %}
+{% block conteudo %}
+<section>
+<h2>{{ secoes.eu.titulo | lower }}</h2>
+{{ pagina.conteudo }}
+<div><a href="{{ secoes.eu.url }}">{{ t.mais_eu }}</a></div>
+</section>
+<section>
+<h2>{{ secoes.trajetoria.titulo | lower }}</h2>
+<div class="lista">
+{% for g in dados.trajetoria %}
+{% for i in g["itens"] if i.na_inicial is defined and i.na_inicial %}
+<span>{{ i.ano | default("") }}</span><span>{{ i.nome | em(l) | replace(", ", "/") }}, {{ i.resumo | em(l) if i.resumo is defined else i.cargo | em(l) | lower }}</span>
+{% endfor %}
+{% endfor %}
+</div>
+<div><a href="{{ secoes.trajetoria.url }}">{{ t.mais_trajetoria }}</a></div>
+</section>
+{% if escritos %}
+<section>
+<h2>{{ t.ultimos }}</h2>
+{{ lista(escritos[:3]) }}
+<div><a href="{{ secoes.escritos.url }}">{{ t.mais_escritos }}</a></div>
+</section>
+{% endif %}
+<section>
+<h2>{{ secoes.publicacoes.titulo | lower }}</h2>
+<ul>
+{% for p in dados.publicacoes %}
+<li><a href="{{ secoes.publicacoes.url }}#{{ p.id }}">{{ p.titulo[l] }}</a></li>
+{% endfor %}
+</ul>
+</section>
+{% endblock %}

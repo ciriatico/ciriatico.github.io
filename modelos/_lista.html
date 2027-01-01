@@ -1,0 +1,7 @@
+{% macro lista(textos) %}
+<div class="lista">
+{% for p in textos %}
+<span>{{ p.data }}</span><span><a href="{{ p.url }}">{{ p.titulo }}</a></span>
+{% endfor %}
+</div>
+{% endmacro %}

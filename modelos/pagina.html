@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="{{ t.codigo }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if pagina.ref == "inicio" %}{{ t.nome }}{% else %}{{ pagina.titulo }} - {{ t.nome }}{% endif %}</title>
+{% if pagina.descricao %}
+<meta name="description" content="{{ pagina.descricao }}">
+{% endif %}
+<link rel="canonical" href="{{ endereco }}{{ pagina.url }}">
+{% for lingua, p in versoes.items() %}
+<link rel="alternate" hreflang="{{ i18n[lingua].codigo }}" href="{{ endereco }}{{ p.url }}">
+{% endfor %}
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+{# Mostra só as línguas em que a página ou o texto existe. #}
+<nav class="linguas" aria-label="{{ t.aria_linguas }}">
+{% for lingua in linguas if lingua in versoes %}
+{% if lingua == l %}
+<span aria-current="true">{{ t.lingua }}</span>
+{% else %}
+<a href="{{ versoes[lingua].url }}" lang="{{ i18n[lingua].codigo }}" hreflang="{{ i18n[lingua].codigo }}">{{ i18n[lingua].lingua }}</a>
+{% endif %}
+{% endfor %}
+</nav>
+{% if pagina.ref == "inicio" %}
+<h1>{{ t.nome }}</h1>
+{% endif %}
+<nav class="secoes" aria-label="{{ t.aria_secoes }}">
+{% for p in menu %}
+{% if p.url == pagina.url %}
+<span aria-current="page">{{ p.titulo | lower }}</span>
+{% else %}
+<a href="{{ p.url }}">{{ p.titulo | lower }}</a>
+{% endif %}
+{% endfor %}
+</nav>
+<main>
+{% if pagina.ref != "inicio" and not pagina.escrito %}
+<h1>{{ pagina.titulo }}</h1>
+{% endif %}
+{% block conteudo %}
+{{ pagina.conteudo }}
+{% endblock %}
+</main>
+</body>
+</html>

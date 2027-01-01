@@ -1,0 +1,22 @@
+{% extends "pagina.html" %}
+{% block conteudo %}
+{{ pagina.conteudo }}
+<section>
+<h2>{{ t.onde }}</h2>
+<ul>
+{% for c in dados.links.contatos %}
+<li><a href="{{ c.url }}" target="_blank" rel="noopener">{{ c.nome }}</a></li>
+{% endfor %}
+</ul>
+</section>
+{% if dados.links.recomendados %}
+<section>
+<h2>{{ t.recomendo }}</h2>
+<ul>
+{% for s in dados.links.recomendados %}
+<li><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.nome }}</a>: {{ s.motivo[l] }}</li>
+{% endfor %}
+</ul>
+</section>
+{% endif %}
+{% endblock %}

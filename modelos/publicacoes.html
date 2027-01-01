@@ -1,0 +1,28 @@
+{% extends "pagina.html" %}
+{% block conteudo %}
+{{ pagina.conteudo }}
+<div>
+{% for p in dados.publicacoes %}
+<div>{{ loop.index }}. <a href="#{{ p.id }}">{{ p.titulo[l] }}</a></div>
+{% endfor %}
+</div>
+{% set conta = namespace(n=0) %}
+{% for p in dados.publicacoes %}
+<section class="projeto" id="{{ p.id }}">
+<h2>{{ p.titulo[l] }}</h2>
+<p>{{ p.descricao[l] }}</p>
+{% for x in p.textos %}
+{% set conta.n = conta.n + 1 %}
+<div class="publicacao"><span>[{{ conta.n }}]</span><div>
+{% set link = x.link | default(x.doi | default("")) %}
+<div>{% if link %}<a href="{{ link }}" target="_blank" rel="noopener">{{ x.titulo | em(l) }}</a>{% else %}{{ x.titulo | em(l) }}{% endif %}</div>
+<div>{{ x.autores }}. {{ x.onde | em(l) }}.</div>
+{% set formatos = ["pdf", "doi", "bibtex"] | select("in", x) | list %}
+{% if formatos %}
+<div>{% for f in formatos %}<a href="{{ x[f] }}" target="_blank" rel="noopener">{{ f }}</a>{{ " | " if not loop.last }}{% endfor %}</div>
+{% endif %}
+</div></div>
+{% endfor %}
+</section>
+{% endfor %}
+{% endblock %}

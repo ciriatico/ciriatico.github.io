@@ -1,0 +1,11 @@
+{% extends "pagina.html" %}
+{% block conteudo %}
+<header>
+<h1>{{ pagina.titulo }}</h1>
+<div>{{ pagina.data }} | {{ t[pagina.tipo] }}</div>
+</header>
+{{ pagina.conteudo }}
+{% if anterior %}
+<div><a href="{{ anterior.url }}">&lt;- {{ anterior.titulo }}</a></div>
+{% endif %}
+{% endblock %}

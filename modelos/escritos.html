@@ -1,0 +1,19 @@
+{% extends "pagina.html" %}
+{% from "_lista.html" import lista %}
+{% block conteudo %}
+{{ pagina.conteudo }}
+{% for pasta, tipo in [("tecnicos", "tecnico"), ("pessoais", "pessoal")] %}
+{% set textos = escritos | selectattr("tipo", "equalto", tipo) | list %}
+<section>
+<h2>{{ t[pasta] }}</h2>
+{% if textos %}
+{{ lista(textos[:recentes]) }}
+{% if pasta in secoes %}
+<div><a href="{{ secoes[pasta].url }}">{{ t["todos_" + pasta] }}</a> ({{ textos | length }})</div>
+{% endif %}
+{% else %}
+<p>{{ t.vazio }}</p>
+{% endif %}
+</section>
+{% endfor %}
+{% endblock %}

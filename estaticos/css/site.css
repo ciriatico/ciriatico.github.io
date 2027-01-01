@@ -1,0 +1,54 @@
+body {
+  box-sizing: border-box;
+  max-width: calc(76ch + 48px);
+  margin: 0 auto;
+  padding: 40px 24px 56px;
+  background: #fff;
+  color: #000;
+  font: 15px/1.6 ui-monospace, Menlo, Consolas, "DejaVu Sans Mono", monospace;
+  overflow-wrap: break-word;
+}
+
+body, main { display: flex; flex-direction: column; gap: 28px; }
+main { min-width: 0; }
+main > * { min-width: 0; }
+
+a { color: #0000ee; }
+a:hover { background: #0000ee; color: #fff; }
+
+h1, h2, h3, p, ul, ol, pre, blockquote { margin: 0; font-size: 15px; }
+h1 { text-transform: uppercase; }
+h2::before { content: "== "; }
+h2::after { content: " =="; }
+
+section { display: flex; flex-direction: column; gap: 12px; }
+.projeto { gap: 16px; }
+
+ul, ol { padding-left: 28px; display: flex; flex-direction: column; gap: 4px; }
+pre, code { font: inherit; }
+pre { padding-left: 4ch; overflow-x: auto; }
+blockquote { padding-left: 4ch; }
+table { display: block; overflow-x: auto; }
+
+.linguas, .secoes { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.linguas { gap: 4px 1ch; }
+.linguas > * + *::before {
+  content: "|";
+  display: inline-block;
+  width: 2ch;
+  color: #000;
+  background: #fff;
+}
+
+.lista, .item { display: grid; grid-template-columns: 12ch minmax(0, 1fr); gap: 4px 16px; }
+.item { row-gap: 0; }
+.publicacao { display: grid; grid-template-columns: 4ch minmax(0, 1fr); }
+
+/* Notas de rodapé do Markdown: [^1]. O HTML delas sai do gerar.py */
+sup { font-size: inherit; vertical-align: baseline; line-height: inherit; }
+sup a.footnote::before { content: "["; }
+sup a.footnote::after { content: "]"; }
+.footnotes { border-top: 1px dashed #000; padding-top: 16px; }
+.footnotes ol { list-style: none; padding: 0; counter-reset: nota; }
+.footnotes li { counter-increment: nota; }
+.footnotes li > p:first-child::before { content: "[" counter(nota) "] "; }

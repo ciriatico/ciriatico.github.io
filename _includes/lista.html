@@ -1,5 +1,0 @@
-<div class="lista">
-{%- for p in include.textos limit: include.limite %}
-<span>{{ p.date | date: "%Y-%m-%d" }}</span><span><a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a></span>
-{%- endfor %}
-</div>

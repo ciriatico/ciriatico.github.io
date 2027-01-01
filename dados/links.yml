@@ -1,0 +1,11 @@
+contatos:
+  - { nome: github, url: "https://github.com/ciriatico" }
+  - { nome: linkedin, url: "https://www.linkedin.com/in/ciriatico/" }
+  - { nome: google scholar, url: "https://scholar.google.com/citations?user=dUNFiT0AAAAJ" }
+  - { nome: lattes, url: "https://busca-cv-lattes.cnpq.br/curriculo/3703349431990018" }
+
+# Exemplo:
+#   - nome: Nome do site
+#     url: https://exemplo.org
+#     motivo: { pt: por que recomendo, en: why I recommend it, ru: почему рекомендую }
+recomendados: []

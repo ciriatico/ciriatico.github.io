@@ -1,7 +1,0 @@
-<nav class="secoes" aria-label="{{ t.aria_secoes }}">
-{%- for s in site.secoes -%}{%- for p in site.pages -%}{%- if p.ref == s and p.lang == page.lang -%}
-  {%- if p.url == page.url -%}<span aria-current="page">{{ p.title | downcase }}</span>
-  {%- else -%}<a href="{{ p.url | relative_url }}">{{ p.title | downcase }}</a>
-  {%- endif -%}
-{%- endif -%}{%- endfor -%}{%- endfor -%}
-</nav>

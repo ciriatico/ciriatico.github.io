@@ -1,0 +1,20 @@
+{% extends "pagina.html" %}
+{% block conteudo %}
+{{ pagina.conteudo }}
+{% for g in dados.trajetoria %}
+<section>
+<h2>{{ g.titulo[l] }}</h2>
+{% for i in g["itens"] %}
+<div class="item"><span>{{ i.ano | default("") }}</span><div>
+<div><b>{{ i.nome | em(l) }}</b></div>
+{% if i.cargo is defined %}
+<div>{{ i.cargo | em(l) }}.</div>
+{% endif %}
+{% if i.descricao is defined %}
+<div>{{ i.descricao | em(l) }}</div>
+{% endif %}
+</div></div>
+{% endfor %}
+</section>
+{% endfor %}
+{% endblock %}

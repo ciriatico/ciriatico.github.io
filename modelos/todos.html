@@ -1,0 +1,10 @@
+{% extends "pagina.html" %}
+{% from "_lista.html" import lista %}
+{% block conteudo %}
+{% for ano, textos in pagina.textos | groupby("data.year") | reverse %}
+<section>
+<h2>{{ ano }}</h2>
+{{ lista(textos) }}
+</section>
+{% endfor %}
+{% endblock %}

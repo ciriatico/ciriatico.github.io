@@ -1,0 +1,89 @@
+# Cada item tem nome e, se quiser, ano, cargo, descricao, resumo e na_inicial.
+# na_inicial: true mostra o item também na página inicial; resumo é a versão curta usada lá.
+# Nome, cargo, descricao e resumo podem ser um texto só ou ter uma versão por língua.
+- titulo: { pt: trabalho, en: work, ru: работа }
+  itens:
+    - ano: "2026-"
+      nome: Itaú
+      na_inicial: true
+      cargo:
+        pt: Engenheiro de machine learning
+        en: Machine learning engineer
+        ru: Инженер по машинному обучению
+      descricao:
+        pt: Soluções de inteligência artificial, com foco em levá-las à produção.
+        en: Artificial intelligence solutions, with a focus on taking them to production.
+        ru: Решения на основе искусственного интеллекта, с упором на их внедрение в эксплуатацию.
+    - ano: "2025-2026"
+      nome: Solfácil
+      na_inicial: true
+      cargo:
+        pt: Engenheiro de machine learning
+        en: Machine learning engineer
+        ru: Инженер по машинному обучению
+      descricao:
+        pt: "Agentes de IA para atendimento ao cliente: servidores MCP e o sistema que avalia as respostas deles com outro modelo."
+        en: "AI agents for customer service: MCP servers and the system that grades their answers with another model."
+        ru: "ИИ-агенты для обслуживания клиентов: MCP-серверы и система, которая оценивает ответы агентов с помощью другой модели."
+    - ano: "2023-2025"
+      nome: SantoDigital
+      na_inicial: true
+      cargo:
+        pt: Engenheiro de machine learning
+        en: Machine learning engineer
+        ru: Инженер по машинному обучению
+      descricao:
+        pt: Visão computacional, leitura de documentos e chatbots com RAG.
+        en: Computer vision, document processing and RAG chatbots.
+        ru: Компьютерное зрение, обработка документов и чат-боты с RAG.
+    - ano: "2020-2021"
+      nome: Lew'Lara\TBWA
+      cargo: { pt: Analista de BI, en: BI analyst, ru: BI-аналитик }
+    - ano: "2019-2020"
+      nome: Isobar
+      cargo: { pt: Analista de dados e insights, en: Data and insights analyst, ru: Аналитик данных }
+
+- titulo: { pt: pesquisa, en: research, ru: исследования }
+  itens:
+    - ano: "2021-2023"
+      nome: KnEDLe, UnB
+      na_inicial: true
+      resumo:
+        pt: pesquisa em NER jurídico
+        en: legal NER research
+        ru: исследования NER в юридических текстах
+      cargo:
+        pt: Reconhecimento de entidades em textos jurídicos
+        en: Named entity recognition in legal texts
+        ru: Распознавание именованных сущностей в юридических текстах
+      descricao:
+        pt: Dados e modelos para extrair informação do Diário Oficial do Distrito Federal.
+        en: Data and models to extract information from the official gazette of Brazil's Federal District.
+        ru: Данные и модели для извлечения информации из официального вестника Федерального округа Бразилии.
+    - ano: "2018-2020"
+      nome: RESOCIE, UnB
+      cargo:
+        pt: Repensando as Relações entre Sociedade e Estado
+        en: Rethinking the Relations between Society and State
+        ru: Переосмысление отношений общества и государства
+      descricao:
+        pt: Grupo que estuda a interação entre Estado e sociedade nas políticas públicas.
+        en: A group that studies how state and society interact in public policy.
+        ru: Группа, изучающая взаимодействие государства и общества в публичной политике.
+
+- titulo: { pt: formação, en: education, ru: образование }
+  itens:
+    - ano: "2021-2025"
+      nome: UnB
+      cargo: { pt: Ciência da Computação, en: Computer Science, ru: Информатика }
+      descricao:
+        pt: TCC sobre ética e poder em times que desenvolvem IA, com orientação de Edna Dias Canedo.
+        en: Thesis on ethics and power in teams that develop AI, advised by Edna Dias Canedo.
+        ru: "Дипломная работа об этике и власти в командах, разрабатывающих ИИ. Научное руководство: Edna Dias Canedo."
+    - ano: "2016-2020"
+      nome: UnB
+      cargo: { pt: Ciência Política, en: Political Science, ru: Политология }
+      descricao:
+        pt: TCC sobre contas brasileiras de extrema-direita no Twitter, com orientação de Marisa von Bülow.
+        en: Thesis on Brazilian far-right accounts on Twitter, advised by Marisa von Bülow.
+        ru: "Дипломная работа о бразильских ультраправых аккаунтах в Twitter. Научное руководство: Marisa von Bülow."

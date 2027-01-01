@@ -1,0 +1,67 @@
+# Publicações por projeto. A numeração [1], [2]... é automática.
+# O título leva ao link da publicação ou, se não houver, ao doi.
+# Exemplo de texto (link, pdf, doi e bibtex são opcionais; titulo e onde podem ter uma versão por língua):
+#   textos:
+#     - titulo: Título da publicação
+#       autores: Fulana de Tal, Gabriel Ciriático
+#       onde: Nome da revista ou evento, 2022
+#       link: https://exemplo.org/artigo
+#       pdf: /pdf/arquivo.pdf
+#       doi: https://doi.org/10.xxxx/xxxxx
+#       bibtex: /bib/arquivo.bib
+- id: etica
+  titulo:
+    pt: Ética e poder no desenvolvimento de IA
+    en: Ethics and power in AI development
+    ru: Этика и власть в разработке ИИ
+  descricao:
+    pt: O que quem desenvolve IA percebe sobre dilemas éticos e sobre o próprio poder de levantá-los no trabalho.
+    en: How people who develop AI perceive ethical dilemmas and their own power to raise them at work.
+    ru: Как разработчики ИИ воспринимают этические дилеммы и собственную возможность поднимать их на работе.
+  textos:
+    - titulo: May I speak? Perceptions on ethical concerns and power while developing software in AI teams
+      autores: Gabriel M. C. Guimarães, Geraldo Pereira Rocha Filho, Gilmar dos Santos Marques, Edna Dias Canedo
+      onde: Simpósio Brasileiro de Qualidade de Software (SBQS), 2025
+      doi: https://doi.org/10.5753/sbqs.2025.13576
+- id: knedle
+  titulo:
+    pt: "KnEDLe: NLP em textos jurídicos"
+    en: "KnEDLe: NLP for legal texts"
+    ru: "KnEDLe: NLP для юридических текстов"
+  descricao:
+    pt: Extração de informação em textos jurídicos e oficiais, no grupo KnEDLe, da UnB.
+    en: Information extraction from legal and official texts, in the KnEDLe group at UnB.
+    ru: Извлечение информации из юридических и официальных текстов, в группе KnEDLe Университета Бразилиа.
+  textos:
+    - titulo: "DODFMiner: An automated tool for Named Entity Recognition from Official Gazettes"
+      autores: Gabriel M. C. Guimarães, Felipe X. B. da Silva, Andrei L. Queiroz, Ricardo M. Marcacini, Thiago P. Faleiros, Vinicius R. P. Borges, Luís P. F. Garcia
+      onde: Neurocomputing, v. 568, 2024
+      doi: https://doi.org/10.1016/j.neucom.2023.127064
+    - titulo: Legal Document Segmentation and Labeling Through Named Entity Recognition Approaches
+      autores: Gabriel M. C. Guimarães, Felipe X. B. da Silva, Ricardo M. Marcacini, Vinicius R. P. Borges, Luís P. F. Garcia
+      onde: Journal of Information and Data Management (JIDM), v. 15, 2024
+      link: https://journals-sol.sbc.org.br/index.php/jidm/article/view/3368
+    - titulo: Named Entity Recognition Approaches Applied to Legal Document Segmentation
+      autores: Felipe X. B. da Silva, Gabriel M. C. Guimarães, Ricardo M. Marcacini, Andrei L. Queiroz, Vinicius R. P. Borges, Thiago P. Faleiros, Luís P. F. Garcia
+      onde:
+        pt: Symposium on Knowledge Discovery, Mining and Learning (KDMiLe), 2022. 3º melhor artigo
+        en: Symposium on Knowledge Discovery, Mining and Learning (KDMiLe), 2022. 3rd best paper
+        ru: Symposium on Knowledge Discovery, Mining and Learning (KDMiLe), 2022. 3-е место среди лучших статей
+      doi: https://doi.org/10.5753/kdmile.2022.227949
+- id: politica
+  titulo:
+    pt: Política e redes sociais
+    en: Politics and social media
+    ru: Политика и социальные сети
+  descricao:
+    pt: A identidade e o repertório da extrema-direita brasileira no Twitter.
+    en: The identity and repertoire of the Brazilian far right on Twitter.
+    ru: Идентичность и репертуар бразильских ультраправых в Twitter.
+  textos:
+    - titulo: "“Gabinete do ódio”, uma alt-right à brasileira?: identidade e repertório de contas brasileiras de extrema-direita no Twitter"
+      autores: Gabriel M. C. Guimarães
+      onde:
+        pt: Monografia em Ciência Política, UnB, 2020
+        en: Undergraduate thesis in Political Science, UnB, 2020
+        ru: Дипломная работа по политологии, UnB, 2020
+      link: https://bdm.unb.br/handle/10483/27720
