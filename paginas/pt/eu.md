@@ -2,7 +2,7 @@
 ref: eu
 title: Eu
 ---
-Trabalho entre a computação e as ciências sociais. Sou engenheiro de machine learning II, com formação em Ciência Política (2020) e Ciência da Computação (2025), as duas pela Universidade de Brasília (UnB).
+Trabalho entre a computação e as ciências sociais. Sou engenheiro de machine learning, com formação em Ciência Política (2020) e Ciência da Computação (2025), as duas pela Universidade de Brasília (UnB).
 
 ## o que me deixa curioso
 
