@@ -5,7 +5,7 @@
 <h2>{{ t.onde }}</h2>
 <ul>
 {% for c in dados.links.contatos %}
-<li><a href="{{ c.url }}" target="_blank" rel="noopener">{{ c.nome }}</a></li>
+<li><a href="{{ c.url }}"{% if c.url.startswith("http") %} target="_blank" rel="noopener"{% endif %}>{{ c.nome }}</a></li>
 {% endfor %}
 </ul>
 </section>
