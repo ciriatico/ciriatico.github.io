@@ -2,7 +2,7 @@
 # A página de cada um é publicada pelo repositório dele, em ciriatico.page/<repositório>/.
 # pagina pode ser um endereço só ou ter uma versão por língua.
 - id: nomes-de-barbacena
-  nome: Nomes de Barbacena
+  nome: "Memórias de Minas: Nomes de Barbacena"
   descricao:
     pt: Nomes de pessoas mandadas para o Hospital Colônia de Barbacena, em Minas Gerais, com o recorte de jornal de onde cada nome saiu.
     en: Names of people sent to the Colônia psychiatric hospital in Barbacena, Brazil, each with the newspaper clipping it came from. In Portuguese.
