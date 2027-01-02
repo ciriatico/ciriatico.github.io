@@ -5,7 +5,7 @@
 <section id="{{ p.id }}">
 <h2>{{ p.nome }}</h2>
 <p>{{ p.descricao[l] }}</p>
-<div><a href="{{ p.pagina | em(l) }}">{{ p.pagina | em(l) | replace("https://", "") }}</a> | <a href="{{ p.codigo }}" target="_blank" rel="noopener">{{ t.codigo_fonte }}</a></div>
+<div><a href="{{ p.pagina | em(l) }}" target="_blank" rel="noopener">{{ p.pagina | em(l) | replace("https://", "") }}</a> | <a href="{{ p.codigo }}" target="_blank" rel="noopener">{{ t.codigo_fonte }}</a></div>
 </section>
 {% endfor %}
 {% endblock %}
