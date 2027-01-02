@@ -20,6 +20,7 @@ pt:
   pasta_pessoais: pessoais
   vazio: Nada publicado ainda.
   voltar: voltar
+  codigo_fonte: código
   onde: onde me achar
   recomendo: sites que recomendo
 en:
@@ -42,6 +43,7 @@ en:
   pasta_pessoais: personal
   vazio: Nothing published yet.
   voltar: back
+  codigo_fonte: code
   onde: where to find me
   recomendo: sites I recommend
 ru:
@@ -64,5 +66,6 @@ ru:
   pasta_pessoais: lichnye
   vazio: Пока ничего не опубликовано.
   voltar: назад
+  codigo_fonte: код
   onde: где меня найти
   recomendo: сайты, которые я рекомендую
