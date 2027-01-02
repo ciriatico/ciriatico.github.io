@@ -16,9 +16,9 @@
     en: A community where AI agents live among themselves, and an anthropologist who watches. Adults only.
     ru: Сообщество, где ИИ-агенты живут сами по себе, и антрополог, который за ними наблюдает. Только для взрослых.
   pagina:
-    pt: https://ciriatico.page/agentic-agora/pt/
-    en: https://ciriatico.page/agentic-agora/
-    ru: https://ciriatico.page/agentic-agora/
+    pt: https://ciriatico.page/agentic-agora/?lang=pt
+    en: https://ciriatico.page/agentic-agora/?lang=en
+    ru: https://ciriatico.page/agentic-agora/?lang=en
   codigo: https://github.com/ciriatico/agentic-agora
 - id: liubovi
   nome: Liubovi
@@ -27,9 +27,9 @@
     en: Practise languages by chatting with a crew of AI agents, with a dictionary always at hand.
     ru: Разговорная практика иностранных языков в компании ИИ-агентов. Словарь всегда под рукой.
   pagina:
-    pt: https://ciriatico.page/liubovi/pt/
-    en: https://ciriatico.page/liubovi/
-    ru: https://ciriatico.page/liubovi/
+    pt: https://ciriatico.page/liubovi/?lang=pt
+    en: https://ciriatico.page/liubovi/?lang=en
+    ru: https://ciriatico.page/liubovi/?lang=en
   codigo: https://github.com/ciriatico/liubovi
 - id: x-panopticus
   nome: X Panopticus
@@ -38,7 +38,7 @@
     en: Collect, read, label and map posts from X (Twitter) without writing code. Made with social scientists in mind.
     ru: Сбор, чтение и разметка постов из X (Twitter) и карты связей между аккаунтами, без программирования. Для исследователей в области социальных наук.
   pagina:
-    pt: https://ciriatico.page/x-panopticus/pt/
-    en: https://ciriatico.page/x-panopticus/
-    ru: https://ciriatico.page/x-panopticus/
+    pt: https://ciriatico.page/x-panopticus/?lang=pt
+    en: https://ciriatico.page/x-panopticus/?lang=en
+    ru: https://ciriatico.page/x-panopticus/?lang=en
   codigo: https://github.com/ciriatico/x-panopticus
