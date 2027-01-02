@@ -53,6 +53,7 @@ Abra http://localhost:8000. Os rascunhos aparecem, com a data de hoje. Salvou um
 |---|---|
 | Trajetória | `dados/trajetoria.yml` |
 | Publicações | `dados/publicacoes.yml` |
+| Projetos | `dados/projetos.yml` |
 | Links | `dados/links.yml` |
 | Textos da interface | `dados/i18n.yml` |
 | Eu | `paginas/pt/eu.md`, `paginas/en/about.md`, `paginas/ru/obo-mne.md` |

@@ -36,7 +36,7 @@ ENDERECO = "https://ciriatico.page"
 
 # Ordem do seletor de línguas e do menu de seções.
 LINGUAS = ["pt", "en", "ru"]
-SECOES = ["inicio", "eu", "trajetoria", "publicacoes", "escritos", "links"]
+SECOES = ["inicio", "eu", "trajetoria", "publicacoes", "projetos", "escritos", "links"]
 
 # Pasta dentro de escritos/<língua>/ -> tipo do texto.
 TIPOS = {"tecnicos": "tecnico", "pessoais": "pessoal"}

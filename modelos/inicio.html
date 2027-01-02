@@ -32,4 +32,12 @@
 {% endfor %}
 </ul>
 </section>
+<section>
+<h2>{{ secoes.projetos.titulo | lower }}</h2>
+<ul>
+{% for p in dados.projetos %}
+<li><a href="{{ secoes.projetos.url }}#{{ p.id }}">{{ p.nome }}</a></li>
+{% endfor %}
+</ul>
+</section>
 {% endblock %}

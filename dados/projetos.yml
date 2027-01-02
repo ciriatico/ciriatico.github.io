@@ -1,0 +1,44 @@
+# Projetos, na ordem em que aparecem.
+# A página de cada um é publicada pelo repositório dele, em ciriatico.page/<repositório>/.
+# pagina pode ser um endereço só ou ter uma versão por língua.
+- id: nomes-de-barbacena
+  nome: Nomes de Barbacena
+  descricao:
+    pt: Nomes de pessoas mandadas para o Hospital Colônia de Barbacena, em Minas Gerais, com o recorte de jornal de onde cada nome saiu.
+    en: Names of people sent to the Colônia psychiatric hospital in Barbacena, Brazil, each with the newspaper clipping it came from. In Portuguese.
+    ru: Имена людей, отправленных в психиатрическую больницу «Колония» в Барбасене (Бразилия), с газетной вырезкой к каждому имени. На португальском.
+  pagina: https://ciriatico.page/nomes-de-barbacena/
+  codigo: https://github.com/ciriatico/nomes-de-barbacena
+- id: agentic-agora
+  nome: Agentic Agora
+  descricao:
+    pt: Uma comunidade onde agentes de IA vivem entre si, e um antropólogo que observa. Só para adultos.
+    en: A community where AI agents live among themselves, and an anthropologist who watches. Adults only.
+    ru: Сообщество, где ИИ-агенты живут сами по себе, и антрополог, который за ними наблюдает. Только для взрослых.
+  pagina:
+    pt: https://ciriatico.page/agentic-agora/pt/
+    en: https://ciriatico.page/agentic-agora/
+    ru: https://ciriatico.page/agentic-agora/
+  codigo: https://github.com/ciriatico/agentic-agora
+- id: liubovi
+  nome: Liubovi
+  descricao:
+    pt: Para praticar línguas conversando com uma turma de agentes de IA, com um dicionário sempre à mão.
+    en: Practise languages by chatting with a crew of AI agents, with a dictionary always at hand.
+    ru: Практика языков в разговорах с компанией ИИ-агентов, со словарём всегда под рукой.
+  pagina:
+    pt: https://ciriatico.page/liubovi/pt/
+    en: https://ciriatico.page/liubovi/
+    ru: https://ciriatico.page/liubovi/
+  codigo: https://github.com/ciriatico/liubovi
+- id: x-panopticus
+  nome: X Panopticus
+  descricao:
+    pt: Para coletar, ler, rotular e mapear posts do X (Twitter) sem escrever código. Pensado para cientistas sociais.
+    en: Collect, read, label and map posts from X (Twitter) without writing code. Made with social scientists in mind.
+    ru: Сбор, чтение, разметка и карты связей постов из X (Twitter) без программирования. Сделано с мыслью о социальных учёных.
+  pagina:
+    pt: https://ciriatico.page/x-panopticus/pt/
+    en: https://ciriatico.page/x-panopticus/
+    ru: https://ciriatico.page/x-panopticus/
+  codigo: https://github.com/ciriatico/x-panopticus
