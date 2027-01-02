@@ -36,7 +36,15 @@
 <h2>{{ secoes.projetos.titulo | lower }}</h2>
 <ul>
 {% for p in dados.projetos %}
-<li><a href="{{ secoes.projetos.url }}#{{ p.id }}">{{ p.nome }}</a></li>
+<li><a href="{{ secoes.projetos.url }}#{{ p.id }}">{{ p.nome }}</a>
+{% if p.partes is defined %}
+<ul>
+{% for parte in p.partes %}
+<li><a href="{{ secoes.projetos.url }}#{{ parte.id }}">{{ parte.nome }}</a></li>
+{% endfor %}
+</ul>
+{% endif %}
+</li>
 {% endfor %}
 </ul>
 </section>

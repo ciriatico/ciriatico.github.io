@@ -24,7 +24,13 @@ h2::after { content: " =="; }
 section { display: flex; flex-direction: column; gap: 12px; }
 .projeto { gap: 16px; }
 
+/* Projeto dentro de um grupo */
+.parte { margin-top: 8px; padding-left: 4ch; }
+.parte h3::before { content: "-- "; }
+.parte h3::after { content: " --"; }
+
 ul, ol { padding-left: 28px; display: flex; flex-direction: column; gap: 4px; }
+li > ul { margin-top: 4px; }
 pre, code { font: inherit; }
 pre { padding-left: 4ch; overflow-x: auto; }
 blockquote { padding-left: 4ch; }

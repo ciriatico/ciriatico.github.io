@@ -1,14 +1,30 @@
 # Projetos, na ordem em que aparecem.
 # A página de cada um é publicada pelo repositório dele, em ciriatico.page/<repositório>/.
 # pagina pode ser um endereço só ou ter uma versão por língua.
-- id: nomes-de-barbacena
-  nome: "Memórias de Minas: Nomes de Barbacena"
+# Um grupo tem partes no lugar de pagina e codigo. Cada parte é escrita como um projeto.
+- id: memorias-de-minas
+  nome: Memórias de Minas
   descricao:
-    pt: Nomes de pessoas mandadas para o Hospital Colônia de Barbacena, em Minas Gerais, com o recorte de jornal de onde cada nome saiu.
-    en: Names of people sent to the Colônia psychiatric hospital in Barbacena, Brazil, each with the newspaper clipping it came from. In Portuguese.
-    ru: Имена людей, отправленных в психиатрическую больницу «Колония» в Барбасене (Бразилия), с газетной вырезкой к каждому имени. На португальском.
-  pagina: https://ciriatico.page/nomes-de-barbacena/
-  codigo: https://github.com/ciriatico/nomes-de-barbacena
+    pt: Dados abertos para recuperar os nomes de gente que a história de Minas Gerais guardou como número, preço ou diagnóstico.
+    en: Open data to recover the names of people whom the history of Minas Gerais, Brazil, kept as a number, a price or a diagnosis. In Portuguese.
+    ru: Открытые данные, которые возвращают имена людям, оставшимся в истории бразильского штата Минас-Жерайс лишь номером, ценой или диагнозом. На португальском.
+  partes:
+    - id: nomes-de-barbacena
+      nome: Nomes de Barbacena
+      descricao:
+        pt: Nomes de pessoas mandadas para o Hospital Colônia de Barbacena, com o recorte de jornal de onde cada nome saiu.
+        en: Names of people sent to the Colônia psychiatric hospital in Barbacena, each with the newspaper clipping it came from.
+        ru: Имена людей, отправленных в психиатрическую больницу «Колония» в Барбасене, с газетной вырезкой к каждому имени.
+      pagina: https://ciriatico.page/nomes-de-barbacena/
+      codigo: https://github.com/ciriatico/nomes-de-barbacena
+    - id: nomes-da-escravidao
+      nome: Nomes da Escravidão
+      descricao:
+        pt: Nomes e famílias de pessoas escravizadas, achados em inventários, censos e batismos, com a fonte de cada registro.
+        en: Names and families of enslaved people, found in probate inventories, censuses and baptism records, with the source of each entry.
+        ru: Имена и семьи порабощённых людей, найденные в описях наследства, переписях и записях о крещении, с источником каждой записи.
+      pagina: https://ciriatico.page/nomes-da-escravidao/
+      codigo: https://github.com/ciriatico/nomes-da-escravidao
 - id: agentic-agora
   nome: Agentic Agora
   descricao:
