@@ -1,5 +1,5 @@
 ---
 layout: trajetoria
 ref: trajetoria
-title: Путь
+title: Опыт
 ---
